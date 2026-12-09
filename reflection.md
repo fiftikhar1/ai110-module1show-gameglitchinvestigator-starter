@@ -38,13 +38,12 @@ When I went to fix my second bug, there wasn't actually a bug, but the AI did it
 ## 3. Debugging and testing your fixes
 
 - How did you decide whether a bug was really fixed?
-Whether or not if gave me the correct output or not.
+Whether or not if gave me the correct output or not when i tested it, and if the problem actually was corrected.
 - Describe at least one test you ran (manual or using pytest)  
   and what it showed you about your code.
   When putting in a guess, if the number was under the secret, it told me to go higher.
 - Did AI help you design or understand any tests? How?
-
-Yes, for my second test it made me realize that I was looking at the incorrect problem!
+Pytests, yes. It told me the bugsI was missing. and also for my second test it made me realize that I was looking at the incorrect problem!
 
 ---
 
