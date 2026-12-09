@@ -50,6 +50,7 @@ Pytests, yes. It told me the bugsI was missing. and also for my second test it m
 ## 4. What did you learn about Streamlit and state?
 
 - How would you explain Streamlit "reruns" and session state to a friend who has never used Streamlit?
+What I learned about streamlit is that it can be very tricky, and I had to save my code before trying to play the game correctly again.
 
 ---
 
