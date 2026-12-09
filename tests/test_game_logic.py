@@ -1,4 +1,9 @@
-from logic_utils import check_guess, update_score
+from logic_utils import (
+    check_guess,
+    get_range_for_difficulty,
+    parse_guess,
+    update_score,
+)
 
 def test_winning_guess():
     # If the secret is 50 and guess is 50, it should be a win
@@ -23,3 +28,15 @@ def test_win_score_decreases_by_attempt_and_has_minimum():
     assert update_score(5, "Win", 1) == 95
     assert update_score(5, "Win", 10) == 15
     assert update_score(5, "Win", 11) == 15
+
+def test_get_range_for_difficulty():
+    assert get_range_for_difficulty("Easy") == (1, 20)
+    assert get_range_for_difficulty("Normal") == (1, 100)
+    assert get_range_for_difficulty("Hard") == (1, 50)
+    assert get_range_for_difficulty("Unknown") == (1, 100)
+
+def test_parse_guess():
+    assert parse_guess("42") == (True, 42, None)
+    assert parse_guess("42.9") == (True, 42, None)
+    assert parse_guess("") == (False, None, "Enter a guess.")
+    assert parse_guess("oops") == (False, None, "That is not a number.")
