@@ -25,19 +25,18 @@ It wrote the code, ran away, and now the game is unplayable.
 
 ## 📝 Document Your Experience
 
-- [ ] Describe the game's purpose.
-- [ ] Detail which bugs you found.
-- [ ] Explain what fixes you applied.
+Game Glitch Investigator is a Streamlit number guessing game where you pick a difficulty (Easy, Normal, or Hard), guess a secret number within a set range and attempt limit, get hints and score updates, and hit New Game to play again. While debugging it, I ran into flipped hints, even-turn string comparisons breaking guesses, attempts starting at 1 instead of 0, New Game not resetting old stats (score, history, status) or using the right difficulty range, weird scoring in update_score, and NotImplementedError stubs at the bottom of app.py overriding the real functions. To fix everything, I corrected the hint logic and kept the secret number an integer, started attempts at 0, made New Game properly reset the round using the current difficulty range, cleaned up the scoring and moved the helper functions into logic_utils.py (importing them into app.py and dropping the stubs), then tested it all with Streamlit and pytest.
 
 ## 📸 Demo Walkthrough
 
 Describe your fixed game in numbered steps so a reader can follow along without watching a video:
 
-1. <!-- Describe this step -->
-2. <!-- Describe this step -->
-3. <!-- Describe this step -->
-4. <!-- Describe this step -->
-5. <!-- Add more steps as needed -->
+1. Enter a guess of 25
+2. game returns "Too High"
+3. Enter a guess of 20-"Too Low"
+4. Scores update correctly for each guess
+5. If guessed correctly-- "Correct"
+6. If user runs out of attempts--"Out of Attempts"
 
 **Screenshot** *(optional)*: <!-- Insert a screenshot of your fixed, winning game here -->
 

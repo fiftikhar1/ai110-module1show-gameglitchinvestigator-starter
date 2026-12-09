@@ -57,6 +57,10 @@ What I learned about streamlit is that it can be very tricky, and I had to save 
 ## 5. Looking ahead: your developer habits
 
 - What is one habit or strategy from this project that you want to reuse in future labs or projects?
+Paying attention to pytests, because even though I thought nothing was wrong with my code at one point- the pytests pointed it out.
   - This could be a testing habit, a prompting strategy, or a way you used Git.
 - What is one thing you would do differently next time you work with AI on a coding task?
+Make sure I am very specific, and ask the AI if it sees the bug that I do, because for one i was wrong.
 - In one or two sentences, describe how this project changed the way you think about AI generated code.
+
+I think AI generated code can be helpful, but it also has bugs of its own. It makes things easier and faster.
