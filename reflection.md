@@ -8,21 +8,23 @@ Answer each question in 3 to 5 sentences. Be specific and honest about what actu
 - List at least two concrete bugs you noticed at the start  
   (for example: "the hints were backwards").
 
+The game looked pretty simple when I first started it. Two concrete bugs I found were that #1, The hints were giving the wrong direction and they were backwards. #2 Would be the score failing to reset after starting a new game. running "pip install -r requirements.txt" Also failed. 
 **Bug Reproduction Log**
 
 Document at least 3 bugs you found. Add rows as needed.
 
 | Input | Expected Behavior | Actual Behavior | Console Output / Error |
-|-------|-------------------|-----------------|------------------------|
-| | | | |
-| | | | |
-| | | | |
+|Guess 50 |Hint saying go lower |Hint saying go higher|N/A|
+| Press New game|History and Score reset |Nothing resets, old history and score stays | N/A|
+| A number | Attemps go up by 1|Attempt goes up on the second input. |N/a |
+
 
 ---
 
 ## 2. How did you use AI as a teammate?
 
 - Which AI tools did you use on this project (for example: ChatGPT, Gemini, Copilot)?
+Copilot
 - Give one example of an AI suggestion that was correct (including what the AI suggested and how you verified the result).
 - Give one example of an AI suggestion you did not accept as written (including what the AI suggested, why you rejected or changed it, and how you verified your version). It does not have to be a suggestion that was wrong: over-engineered, out of scope, harder to read, or a poor fit for this codebase all count.
 
