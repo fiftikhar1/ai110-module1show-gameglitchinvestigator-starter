@@ -17,6 +17,7 @@ Document at least 3 bugs you found. Add rows as needed.
 |Guess 50 |Hint saying go lower |Hint saying go higher|N/A|
 | Press New game|History and Score reset |Nothing resets, old history and score stays | N/A|
 | A number | Attemps go up by 1|Attempt goes up on the second input. |N/a |
+|Input|score changing correctly| incorrect score|N/A|
 
 
 ---
@@ -30,14 +31,20 @@ The AI said that the code labels a guess above the secret as too high, but then 
 
 - Give one example of an AI suggestion you did not accept as written (including what the AI suggested, why you rejected or changed it, and how you verified your version). It does not have to be a suggestion that was wrong: over-engineered, out of scope, harder to read, or a poor fit for this codebase all count.
 
+When I went to fix my second bug, there wasn't actually a bug, but the AI did it anyway.
+
 ---
 
 ## 3. Debugging and testing your fixes
 
 - How did you decide whether a bug was really fixed?
+Whether or not if gave me the correct output or not.
 - Describe at least one test you ran (manual or using pytest)  
   and what it showed you about your code.
+  When putting in a guess, if the number was under the secret, it told me to go higher.
 - Did AI help you design or understand any tests? How?
+
+Yes, for my second test it made me realize that I was looking at the incorrect problem!
 
 ---
 
